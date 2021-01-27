@@ -41,6 +41,8 @@
 	- change any other options if you'd like to, what each option does is described in `config.docs.json`
 - done! `database.json` or `log.txt` should not be edited manually, the bot does that automatically
 
+To setup Rich Presence, view [this article](https://github.com/blueYOSHI9000/SchwiRSS/wiki/Setup-Rich-Presence) (warning: it isn't exactly user-friendly *currently*).
+
 # Run SchwiRSS on startup
 ## Windows
 - open commandline (press Win+R, then enter `cmd`)
