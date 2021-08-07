@@ -45,6 +45,8 @@ To setup Rich Presence, view [this article](https://github.com/blueYOSHI9000/Sch
 
 # Run SchwiRSS on startup
 ## Windows
+**IMPORTANT:** This startup uses vbs scripts which Windows has apparently deprecated so it liekly won't work anymore unless you wanna fuck around with Windows Defender and regedit for an hour.
+
 - open commandline (press Win+R, then enter `cmd`)
 - enter `py -V` - if it outputs something like `Python 3.8.3` it's good
 	- if that didn't work try entering `python -V` or `python3 -V`
